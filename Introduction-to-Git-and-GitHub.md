@@ -76,8 +76,20 @@ Comanda **$ git branch -D new_branch**
 ![Selecció_065](https://user-images.githubusercontent.com/71662908/95477921-2b815d80-0989-11eb-9bbc-92844f1d12fa.png)
 
 
-
 ## Inspecting Changes  
+  
+Comanda **$ git log --oneline**  
+![image](https://user-images.githubusercontent.com/71662908/95478957-7ea7e000-098a-11eb-85cb-9432fb61b658.png)
+
+Modifiquen fitxer i visualitzem canvis amb la comanda **$ git diff Fitxer_1.txt**  
+![image](https://user-images.githubusercontent.com/71662908/95479782-70a68f00-098b-11eb-8461-ce209d651d33.png)
+
+Comanda per comparar commits **$ git diff old_hash..new_hash**  
+![image](https://user-images.githubusercontent.com/71662908/95481971-ea3f7c80-098d-11eb-8236-0fe9be7c534c.png)
+
+Comanda per visualitzar els commits **$ git show hash / git show hash Fitxer_1.txt**  
+![image](https://user-images.githubusercontent.com/71662908/95482130-13600d00-098e-11eb-9d3b-1110ad1ebab6.png)
+
 
 > Working with Older Versions of the Repositories  
 
