@@ -91,6 +91,4 @@ Comanda per visualitzar els commits **$ git show hash / git show hash Fitxer_1.t
 ![image](https://user-images.githubusercontent.com/71662908/95482130-13600d00-098e-11eb-9d3b-1110ad1ebab6.png)
 
 
-> Working with Older Versions of the Repositories  
-
 
