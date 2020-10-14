@@ -1,5 +1,5 @@
 # **Git locally**
-## Introduction to Branching 
+## Introducció a les branques  
   
 Comanda **$ git log --oneline**  
 ![Selecció_048](https://user-images.githubusercontent.com/71662908/95471923-ba3eac00-0982-11eb-8ff4-b77897a7ec20.png)
@@ -17,7 +17,7 @@ Comanda **$ git log --oneline --decorate**
 ![Selecció_052](https://user-images.githubusercontent.com/71662908/95472908-dabb3600-0983-11eb-9c5b-fe9c6165ab68.png)
 
 
-## Merging branches  
+## Fusionant branques 
 
 Crean canvis a la branca _devel_  
 **$ gedit TestBranch.txt**  
@@ -36,11 +36,11 @@ Comanda **$ git merge devel**
 Comanda **$ git branch -d devel**  
 ![image](https://user-images.githubusercontent.com/71662908/95474614-9b8de480-0985-11eb-9526-0d9e64412c9a.png)
   
-Comanda **$ git log --all --decorate --oneline --graph**
+Comanda **$ git log --all --decorate --oneline --graph**  
 ![image](https://user-images.githubusercontent.com/71662908/95474636-a2b4f280-0985-11eb-81ac-2a725a754468.png)  
   
 
-## Branch Management  
+## Administració de les branques  
 Comanda per mostrar les branques locals **$ git branch**  
 ![image](https://user-images.githubusercontent.com/71662908/95477190-5d45f480-0988-11eb-83d4-a18cfd4be60f.png)
 
@@ -76,7 +76,7 @@ Comanda **$ git branch -D new_branch**
 ![Selecció_065](https://user-images.githubusercontent.com/71662908/95477921-2b815d80-0989-11eb-9bbc-92844f1d12fa.png)
 
 
-## Inspecting Changes  
+## Inspeccionant canvis  
   
 Comanda **$ git log --oneline**  
 ![image](https://user-images.githubusercontent.com/71662908/95478957-7ea7e000-098a-11eb-85cb-9432fb61b658.png)
