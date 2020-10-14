@@ -1,4 +1,4 @@
-# **Git locally**
+# **Git Localment**  
 ## Introducció a les branques  
   
 Comanda **$ git log --oneline**  
